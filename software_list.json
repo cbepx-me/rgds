@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T10:54:34Z",
+  "last_updated": "2026-12-04T13:29:08Z",
   "repository_name": "StockOS Software Repository",
   "repository_version": "1.0.6",
   "software": [
@@ -7,13 +7,13 @@
       "id": "rgds_tune",
       "name": "RGds_TUNE",
       "name_zh": "RGds 调频",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description_en": "RGds TUNE supports adjusting CPU and GPU frequencies, suitable for RGds and RGds plus, and is a test version of functional software.",
       "description_zh": "RGds 调频支持调节 CPU 和 GPU 频率，适用于 RGds 和 RGds plus，是一款测试性的功能软件。",
       "category": "tools",
-      "download_url": "rgds-tune-1.0.0.zip",
-      "size": 56454,
-      "md5": "14a1489eb9db8c22fedb0f50d9188b6c",
+      "download_url": "rgds-tune-1.0.1.zip",
+      "size": 57115,
+      "md5": "7322ed3d63e0a5b4f4d962b90c76bba0",
       "icon_url": "icon.png",
       "author": "cbepx-me",
       "screenshots": [
