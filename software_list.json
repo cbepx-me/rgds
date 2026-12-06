@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T13:29:08Z",
+  "last_updated": "2026-12-06T04:39:16Z",
   "repository_name": "StockOS Software Repository",
   "repository_version": "1.0.6",
   "software": [
@@ -84,8 +84,8 @@
       "description_zh": "魔改系统用来定制默认的遮罩设置的软件。",
       "category": "tools",
       "download_url": "Bezel_Custom_Manager_v1.2.zip",
-      "size": 384623,
-      "md5": "6ec721359460e1ee719bb6fcb13a5947",
+      "size": 248092,
+      "md5": "f40afad47ebca974010678c7df7504b7",
       "icon_url": "icon.png",
       "author": "cbepx-me",
       "screenshots": [
@@ -108,8 +108,8 @@
       "description_zh": "一款支持时钟，秒表，倒计时和时间设置功能的软件。",
       "category": "tools",
       "download_url": "clock_v1.3.zip",
-      "size": 585430,
-      "md5": "19a4d6eb64064bc37e4bb4165ca836fd",
+      "size": 448897,
+      "md5": "882ea25cde1db05c48e1f8f6e3dea926",
       "icon_url": "icon.png",
       "author": "cbepx-me",
       "screenshots": [
@@ -132,8 +132,8 @@
       "description_zh": "一款用来浏览图片的软件，支持幻灯片播放。",
       "category": "tools",
       "download_url": "Img_browser_v1.2.zip",
-      "size": 385776,
-      "md5": "589a1c1ae770a8c6331eec618d9a4012",
+      "size": 249246,
+      "md5": "9f9d0fb35c9d7a9784edff2baa155853",
       "icon_url": "icon.png",
       "author": "cbepx-me",
       "screenshots": [
